@@ -59,6 +59,8 @@ chmod +x scripts/system_health.sh scripts/app_health.sh
 
 ## Verified Outputs
 
+task1
+
 ### Kubernetes Pods Status (`kubectl get pods`)
 ```text
 NAME                                  READY   STATUS    RESTARTS   AGE
@@ -77,7 +79,7 @@ wisecow-deployment-7b9464bb74-mxrx4   1/1     Running   0          4m5s
                 ||----w |
                 ||     ||</pre>
 ```
-
+task 2
 ### System Health Monitoring Output (`./scripts/system_health.sh`)
 ```text
 [2026-12-26 09:26:38] [INFO] Metrics -> CPU: 4% | Memory: 29% | Disk: 2% | Processes: 139
